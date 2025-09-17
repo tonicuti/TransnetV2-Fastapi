@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.conda
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Scene detection output files
+*.scenes.txt
+
+# Temporary files
+temp_*
+tmp_*
+
+# Data files (except example)
+data/*.mp4
+data/*.avi
+!data/example.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
